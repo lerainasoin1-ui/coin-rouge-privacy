@@ -1,0 +1,1 @@
+COIN ROUGE privacy policy
